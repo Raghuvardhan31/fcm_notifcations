@@ -1,0 +1,56 @@
+dd# Django / Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Django local database
+*.sqlite3
+
+# Django logs
+*.log
+
+# Node (if ever used)
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# Firebase / service account keys
+serviceAccountKey.json
+*.json
+
+# VSCode
+.vscode/
+
+# OS / other
+.DS_Store
+Thumbs.db
+
+# Build / coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.coverage.xml
+
+# Reports
+report.xml
+
+# PyInstaller
+dist/
+build/
+
+# macOS
+.AppStore
+
+# Misc
+*.swp
+
