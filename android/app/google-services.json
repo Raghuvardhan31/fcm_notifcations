@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500451964449",
+    "project_id": "chessfcm",
+    "storage_bucket": "chessfcm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500451964449:android:c0b56338ca4782df1ed560",
+        "android_client_info": {
+          "package_name": "com.example.chess"
+        } 
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDllRVHOo7KzxAp3I934R8Ca-_Xl6M-CuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
